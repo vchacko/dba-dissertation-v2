@@ -1,0 +1,441 @@
+% requires: \usepackage{tikz} and \usetikzlibrary{positioning,arrows.meta,calc,fit}
+
+\section{Introduction}
+\label{sec:introduction}
+
+\subsection{Chapter overview}
+\label{sec:overview}
+Many U.S.-based financial institutions are outsourcing their work to India for specialized skills, faster delivery, and uninterrupted coverage. Most of the MoUs and agreements with Indian partners cover the security risks, governance, mitigation plans and even compensation if something goes wrong. Unfortunately, The researcher have personally seen unauthorized people working on different tasks that should be accessible only to selected authorized people. That is a real security and governance issue. Proxy-worker risk is a routine governance problem since we cannot physically verify each worker on a daily basis.
+
+We can analyze risk indicators using AI and produce a report. But that cannot decide what to do next or what happens next. That decision and action need human reasoning and escalation pathways as part of the governance process. This chapter treats AI as a device to alert the leadership about the possible risk indicators and support them in decision-making by converting a weak signal to a defensible action. 
+
+This chapter introduces the problem, states the purpose, puts forward the research questions, and describe the study's contribution.  Then it defines the scope and limitations so that the study starts anchored to proxy-worker risk rather than a cyber security or vendor management. The final section outlines how the remaining chapters build the evidence, analysis and implications.
+
+\subsection{Definitions and theoretical boundary conditions}
+\label{sec:definitions}
+Before the argument can proceed, we need to fix the meaning and definition of central terms. In this section, we define the central terms and set the boundaries that keep the study focused. 
+
+\textbf{Client.} A client is the U.S.-based financial entity that outsources its work to an entity in India legally. 
+
+\textbf{Vendor.} A vendor is an Indian entity that entered into a legal contract with a U.S.-based financial entity, gets the works done with authorized workers.  
+
+\textbf{Proxy-worker.} A proxy-worker is a person or entity who does contracted work, operates systems, and produces deliverables on behalf of an authorized worker without the authorization and consent of the client.
+
+\textbf{Proxy-worker risk.} Proxy-worker risk starts when a proxy-worker works on behalf of an authorized worker or Vendor. For that, systems, data, credentials and privileged access may be used by proxy-worker. The client may face security brach, fraud, data breach, compliance failure, unauthorized spending, and/or service disruption.
+
+\textbf{AI-derived risk indicators.} AI-derived risk indicators are alerts and signals identified and risk-scores generated using AI from work data. This may include suspicious time-zone patterns, unusual device or network behaviors, shifts in work pace, inconsistencies in work output, etc. These indicators are used as input to governance decisions.  This study focus on how leaders interpret them to make decisions, not how the underlying models perform.
+
+\textbf{AI-informed leadership governance.} AI-informed leadership governance is the system that manages proxy-worker risk. It decides who has the decision-making authority, when  escalation should happen, who is accountable, what ethical limits apply, and how to run oversight in practice. Governance also defines what counts as sufficient evidence, how the decisions are recorded and tracked, and how feedback is used for stronger governance.
+
+\textbf{Governance maturity.} In this study, governance maturity  is defined as  how consistently these processes are applied across vendors.
+
+\textbf{Boundary conditions.} Authorized staffing arrangements with proper disclosure, identification and governance are outside the scope of this study. Approved subcontracting, transparent team collaboration, approved staffing changes, and performance issues involving an approved worker are not proxy-worker behavior unless identity substitution is involved. The focus is narrow by design: an unapproved actor operating under an approved identity.
+
+\textbf{Delimitations.} This study does not measure the damage due to proxy-worker involvement and it doesn't compare AI models on technical grounds. Here we use AI as an enabler for indicator generation, not an object of inquiry. The most important thing is how governance process interpret those indicators and how leadership makes a decision that is proportionate and defensible. 
+
+\subsection{Background}
+Outsourcing is very important for many clients. This involves many vendors.  This brings a persistent identity-assurance problem with it. Vendors may include prime vendors, subcontractors, staffing partners, and distributed delivery teams working across time zones, geographies, and accountability boundaries. Proxy-worker risk becomes a governance concern for a simple reason: delivery can continue uninterrupted even while the identity of a person working on it remains uncertain.
+
+The \citet{IBMPonemon2025CostOfBreach} study links 77\% of data breaches to third-party vulnerabilities and 97\% of AI-related breaches occur without adequate governance. The \citet{Whistic2025ImpactReport} study notices that many clients still use manual vendor-assessment methods and governance. They mainly use questionnaires that are used at time of onboarding a vendor or filled out periodically - mostly annually. This cannot give any indicator on who is actually doing the work. And \citet{WEF2023CybersecurityOutlook} discovers that supply-chain risk is compounding faster than most clients can govern it properly.
+
+The researcher's own experience suggests multiple cases of proxy-worker incidents. It illustrates a governance failure mode that recurs across this dissertation: proxy-worker signals are never detected or proxy-worker signals are detected, yet the vendors still lack the decision rights, escalation process, or accountability structure needed to act on them.
+
+\subsubsection{Outsourcing in financial services and extended vendor ecosystems}
+The outsourcing model in financial services is layered by design, mostly to improve security, scalability, improved services, better performance, and compliance. A typical outsourcing model runs through a prime vendor, one or more subcontractors, and multiple staffing channels. Tracking the identity of the actor and under what authority is really hard to track. The work itself can move across the time zones, with scheduled handoffs between onshore and offshore vendors or teams.
+
+Privileged access is assumed to exist here by default. The support team may need access to production logs, identity systems, and operational tooling to resolve incidents quickly. Development teams need access to code repositories, shared environments, API keys and shared environments to ship the code changes. Since each vendor in the multi-vendor scheme manages their own access separately. The client typically can see the prime vendor with clarity and the visibility to everyone downstream fades at every level. Here, identity assurance is a governance problem rather than a technical problem. The chat system, access logs, commit histories, etc. becomes the de facto account of how work moved. This helps teams operate at scale, but they can also hide who actually did the work.  In a layered outsourcing schema, the same artifact can be used by multiple people, across several teams and time zones.  This makes it genuinely difficult to say with confidence who did what. Round-the-clock handoffs compound the problem further. A single change request might move through three teams in three different time zones in one day. One opens it, another modifies it, and a third one verifies it. When delivery comes under pressure, the vendors prioritize speed and continuity over identity verification. 
+
+The identity assurance has to be built into daily governance rather than reserved for occasional compliance check. Leaders need a rules matrix for  who decides, when to escalate, and how work gets verified. Without them, vendors drift slowly and often invisibly to practices that leave accountability unclear while the results on the surface appear fine.
+
+\subsubsection{Why proxy workers represent a distinct human-layer risk}
+Proxy-worker risk is easy to state and hard to manage. It cuts off the connection between an approved worker and the client. This cannot be confined to malicious intent and that is the part that makes it difficult to identify. 
+
+Credential sharing happens when an approved person lets someone else use their credentials, sometimes as an emergency exception or simply for convenience. In the record, this will look like a routine activity on an approved account. It can leave subtler traces.
+
+The above case may be a work arrangement, whereas, the researcher has seen the authorized person outsourcing the work along with credentials to unauthorized workers, secretly, which is a greater security and compliance threat.
+
+
+Identity misrepresentation happens when the person who attended the interview is not the same person actually doing the work. It tends to surface through repeated failures to attend verification calls, an inconsistent communication style, or a different quality of work.
+
+None of these could be traced easily using access log, ticket history, a code commit, or a chat transcript. It is the pattern across them that calls for interpretation, and interpreting the pattern becomes a central part of leadership decision-making to manage the proxy-worker risk. 
+
+\subsubsection{Limits of traditional third-party risk controls}
+Traditional controls verify that a policy exists, and fails to verify if it is followed  properly. In most cases, it will be written into an agreement, and it is initially verified through questionnaires, certification, and audits. None of these offers a continuous verification. The proxy-work tends to surface precisely in the gap between policy and practice. This gap widens  when teams are under pressure.
+
+Audits check samples, not every transaction or handoff, which leaves room for temporary work arrangements, credential sharing, or similar activities. Layered vendor arrangements make this worse. Since the controls apply unevenly across layers, the client may have real visibility in to the prime vendor and not to the activities of subcontractors. Another weakness is that the client verifies the vendor, not individual workers. A vendor can have perfect onboarding records, and the client can have no reliable way to ensure that the account holder is actually doing the work.
+
+When a signal appears, it is often unclear whether the issue belongs to the security, operations, or vendor risk. That ambiguity delays the response and dilutes accountability. This is the judgment problem this dissertation addresses: how AI-informed leadership governance can help leadership to reach decisions that are clear, faster, more accountable, and more defensible. 
+
+\subsubsection{AI-derived risk indicators inform decisions, but leadership converts them into governance action}
+AI can identify early risk indicators from routine work that a person may miss. This may include unusual access, device changes, different work patterns, or a mismatch between a commit, ticket, and chat history. None of these proves an identity issue, but together they can raise a valid concern about who is actually doing the work.
+
+These indicators need context. A time-zone change may be due to travel or a shift change. A device change may simply mean remote work. Without clear rules, the same signal can be interpreted differently and may lead to a wrong conclusion.
+
+AI can flag the pattern, but leadership has to decide what it means and what action is needed. Leaders decide when to verify identity, restrict access, involve compliance, or take no action. These decisions should be fair, proportionate, documented, and accountable.
+
+This study focuses on how governance interprets AI-based indicators and how leadership makes decisions when the signal does not provide the full picture.
+
+\subsubsection{A case from practice, with details anonymized}
+
+\textbf{Context.} In one anonymized case, a regulated financial-services operation used distributed support teams, overnight processing, and early-morning handoffs. Delivery was managed through a prime vendor, with additional staff during peak periods. Support teams had privileged access to logs and operational tools and worked under pressure to meet recovery targets.
+
+\textbf{Observation.} The support activity showed signs that the person doing the work may not match the identity on record. One staff member repeatedly failed to join a live verification call. Another person then joined the technical discussion and gave specific instructions. Access logs also showed unusual timing and device changes within the same shift. None of these signals proved proxy-worker activity on its own, and delivery performance remained normal.
+
+\textbf{Interpretation gap moment.} When the concerns were raised, it was unclear who should decide what to do next. Delivery leadership was concerned that escalation could affect service continuity and the vendor relationship. Security and compliance were not consistently involved, and there was no clear threshold for identity verification. No action was taken, and access continued under the same accounts.
+
+\textbf{Implication.} This case shows that a risk signal can exist without governance action. The first gap is identifying the risk. The second is deciding what to do after the risk is identified. This distinction forms the basis of the two-gap concept and the framework introduced below.
+
+\begin{figure}[!htbp]
+\centering
+\resizebox{0.9\linewidth}{!}{%
+\begin{tikzpicture}[
+    font=\small,
+    node distance=10mm and 12mm,
+    box/.style={draw, rounded corners, align=center, inner sep=6pt, minimum width=28mm, minimum height=10mm},
+    gap/.style={draw, dashed, rounded corners, align=center, inner sep=6pt, minimum width=28mm, minimum height=10mm},
+    arr/.style={-Latex, line width=0.6pt}
+]
+\node[box] (signals) {Operational\\ signals};
+\node[gap, right=of signals] (detectgap) {Detection\\ gap};
+\node[box, right=of detectgap] (indicators) {AI-derived\\ risk indicators};
+\node[gap, right=of indicators] (govgap) {Interpretation\\ gap};
+\node[box, right=of govgap] (decisions) {Governance\\ decisions};
+
+\draw[arr] (signals) -- (detectgap);
+\draw[arr] (detectgap) -- (indicators);
+\draw[arr] (indicators) -- (govgap);
+\draw[arr] (govgap) -- (decisions);
+
+\node[below=3mm of detectgap, align=center, font=\footnotesize] {Fragmented traces\\ and limited synthesis};
+\node[below=3mm of govgap, align=center, font=\footnotesize] {Unclear thresholds\\ and decision rights};
+\end{tikzpicture}%
+}
+\caption{Two-Gap Framing: operational detection gap vs governance interpretation gap}
+\label{fig:two-gap-framing}
+\end{figure}
+
+\subsection{Purpose of the study}
+
+This dissertation will develop an AI-informed leadership governance framework to address proxy-worker risk in U.S.–India financial-services technology outsourcing. The provisional framework draws on ethical leadership, third-party governance, responsible AI, and organizational sensemaking. It examines how leaders interpret AI-derived risk indicators and how governance processes shape the decisions that follow.
+
+\textbf{Practical and regulatory significance.} Proxy-worker risk is not always a single incident. It can continue throughout a vendor relationship. This study connects weak risk indicators to governance action by examining when identity should be verified, when an issue should be escalated, who should be involved, and how the decision should be documented. The framework will support identity assurance and privileged-access governance across U.S.-based clients and India-based vendors.
+
+AI-derived indicators are treated as inputs to governance, not as final decisions. A signal should lead to verification and explanation before any sanction or employment-related action is taken. This supports fairness, proportionality, and accountability.
+
+\textbf{Scholarly significance.} This study addresses the gap between AI-based anomaly detection and leadership governance. Existing research often focuses on technical detection or control maturity, with less attention to decision rights, accountability, and ethics.
+
+Two gaps are central to this dissertation. The first is a detection gap, where scattered operational evidence is not identified or connected. The second is an interpretation gap, where a signal is identified but the organization does not have a clear process to decide what to do next.
+
+The argument is not that AI can solve proxy-worker risk. AI can identify patterns and indicators. Governance determines how those indicators are interpreted and what action follows. The framework therefore focuses on how leadership converts uncertain signals into fair, accountable, and defensible decisions.
+
+\subsection{Problem statement and research gap}
+\subsubsection{Problem statement}
+
+In cross-border outsourcing, the approved worker may not always be the person actually doing the work. When this happens, identity assurance weakens along with confidentiality, auditability, and accountability.
+
+The problem becomes worse under delivery pressure. Decisions are spread across vendor management, security, delivery leadership, and compliance. It may not be clear who should escalate an issue or when identity verification is required. If delivery looks normal, service continuity may get priority over verification. As a result, risk signals may be identified but no action is taken.
+
+This creates both an operational and a governance gap. Organizations need a clear process to decide when a signal requires verification, what action is proportionate, who makes the decision, and how that decision is documented. The main challenge is not only detecting weak signals, but having governance that can interpret them and act on them defensibly.
+
+\subsubsection{Industry evidence and timeliness}
+
+The industry evidence shows that the problem is becoming more serious. \citet{IBMPonemon2025CostOfBreach} attributes 77\% of breaches to third-party vulnerabilities. In financial-services outsourcing, work may move from a U.S.-based client to an India-based prime vendor and then to subcontractors. Direct visibility can reduce at every layer.
+
+\citet{Whistic2025ImpactReport} finds that many organizations still depend on questionnaires and other manual risk assessments. These can confirm that controls exist, but they cannot continuously show who is actually doing the work. They are especially weak at identifying identity substitution after onboarding.
+
+\citet{Moodys2025ReactiveProactiveAI} argues that financial-services firms need to move from reactive compliance to proactive governance with stronger monitoring and oversight, especially in remote delivery environments.
+
+Together, these findings show a clear problem. Third-party risk is increasing, while governance still depends heavily on point-in-time checks. As outsourcing becomes more layered, confirming who is actually doing the work becomes harder. Governance may not keep pace with the risk.
+
+\subsubsection{Research evidence and two related gaps}
+Scholarly research shows many of the same problems seen in practice. Outsourcing reduces direct oversight and visibility into the work \citep{HallerWallen2016}. Even when organizations follow frameworks such as NIST, visibility into vendor activities can still remain limited.
+
+Research on AI-based anomaly detection mainly focuses on the technical problem of finding unusual activity \citep{EjioforEtAl2025,AlmohaimeedEtAl2025}. It gives less attention to what leadership should do after a risk indicator is identified.
+
+This creates two gaps. The first is a detection gap. Evidence may exist across logs, tickets, commits, and chats, but current approaches may fail to connect them. The second is an interpretation gap. Even when a signal is identified, organizations may not have a clear process to decide what it means, who should act, or what action should follow. Delivery pressure can make this worse when speed and continuity get priority over verification.
+
+AI can help identify possible identity-related risk, but the signal itself does not prove proxy-worker activity. Leadership still has to interpret it, verify it, and decide what action is proportionate. This dissertation examines how AI-derived risk indicators can be used within governance to support fair, accountable, and defensible decisions.
+
+\begin{table}[htbp]
+\centering
+\caption{Gap Matrix}
+\label{tab:gap-matrix}
+\begin{tabular}{p{0.22\linewidth}p{0.24\linewidth}p{0.24\linewidth}p{0.24\linewidth}}
+\hline
+\textbf{Stream} & \textbf{What it addresses} & \textbf{What it misses} & \textbf{How the study responds} \\
+\hline
+TPRM frameworks & Baseline controls and vendor assurance & Continuous identity assurance & Governance routines for signals \\
+\hline
+Outsourcing governance & Contractual oversight and delivery management & Weak escalation thresholds & Decision rights and accountability \\
+\hline
+AI anomaly detection & Technical signal discovery & Actionable governance logic & Trust calibration and due process \\
+\hline
+Ethical leadership/behavioral decision-making & Values, fairness, accountability & Signal-to-action pathways & Integrated governance mechanism \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsubsection{Conceptual framework overview}
+The conceptual framework uses three inputs: AI-derived risk indicators, vendor context, and governance maturity. These help leadership understand the signal and decide whether it needs verification, access restriction, escalation, or no action. The decision should be proportionate, documented, and accountable. This is where the two-gap concept applies: one gap is in detecting the risk and the other is in deciding what to do after it is detected.
+
+The framework should help leadership verify identity, review access, escalate to the right team, and reduce recurrence by improving controls and vendor accountability. AI-informed leadership governance therefore sits between risk detection and accountable action.
+
+\subsection{Research design overview}
+This dissertation places AI-informed leadership governance between detection and accountability. To understand how this works for proxy-worker risk, the study uses a qualitative multiple-case design. Operational signals may show possible risk, but they cannot explain how leaders interpret them or decide what to do next. Interviews help understand that judgment, while document analysis connects those decisions to governance practice and operational records.
+
+The study will interview governance practitioners involved in U.S.-based financial-services relationships with India-based technology-service providers. Industry reports and other secondary sources provide additional context, but they are not treated as proof. The study focuses on how signals are interpreted, escalated, and acted on, including how leaders judge trust, assign accountability, and deal with ethical concerns. It does not evaluate AI model performance. AI-derived risk indicators are treated only as inputs to governance decisions.
+
+Rigor will come through triangulation, clear coding, documented analysis, and an audit trail connecting findings back to evidence. Ethical requirements include informed consent, anonymity, and confidentiality. The governance approach also follows the same principle: AI-derived indicators should lead to verification and proportionate action, not direct punishment.
+
+\begin{figure}[!htbp]
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[
+    font=\small,
+    node distance=9mm and 9mm,
+    arr/.style={-Latex, line width=0.6pt},
+    box/.style={draw, rounded corners, align=center, inner sep=5pt, minimum width=27mm, minimum height=15mm},
+    gap/.style={draw, dashed, rounded corners, align=center, inner sep=5pt, minimum width=22mm, minimum height=15mm},
+    mech/.style={draw, thick, rounded corners, align=center, inner sep=6pt, minimum width=33mm, minimum height=28mm},
+    ctx/.style={draw, rounded corners, align=center, inner sep=4pt, minimum width=25mm, minimum height=8mm, font=\scriptsize}
+]
+
+\node[box] (signals) {Operational\\ signals\\ \footnotesize(logs, tickets,\\ commits, chats)};
+\node[gap, right=of signals] (dgap) {Detection\\ gap};
+\node[box, right=of dgap] (indicators) {AI-derived\\ risk indicators};
+\node[gap, right=of indicators] (igap) {Interpretation\\ gap};
+\node[mech, right=of igap] (mech) {AI-Informed\\ Leadership\\ Governance\\[2pt]
+\footnotesize Sensemaking\\ Trust calibration\\ Transparency\\ Data ethics\\ Accountability};
+
+\node[ctx, above=7mm of mech, xshift=-15mm] (vendor) {Vendor context};
+\node[ctx, above=7mm of mech, xshift=15mm] (maturity) {Governance maturity};
+
+\node[box, below=16mm of mech] (actions) {Governance\\ actions\\ \footnotesize Verification\\ Escalation\\ Access limits};
+\node[box, below=16mm of igap] (audit) {Audit\\ evidence\\ \footnotesize Documented\\ rationale};
+\node[box, below=16mm of indicators] (outputs) {Outputs\\ \footnotesize Timely action\\ Reduced recurrence\\ Resilience};
+
+\draw[arr] (signals) -- (dgap);
+\draw[arr] (dgap) -- (indicators);
+\draw[arr] (indicators) -- (igap);
+\draw[arr] (igap) -- (mech);
+\draw[arr] (vendor) -- (mech);
+\draw[arr] (maturity) -- (mech);
+\draw[arr] (mech) -- (actions);
+\draw[arr] (actions) -- (audit);
+\draw[arr] (audit) -- (outputs);
+\draw[arr] (outputs.south) -- ++(0,-6mm) -| (signals.south);
+\node[font=\scriptsize, align=center, anchor=west] at ($(signals.south)+(2mm,-6mm)$) {Learning: lessons feed back into signals and governance maturity};
+
+\node[draw, dash dot, rounded corners, inner sep=9mm, fit=(signals)(dgap)(indicators)(igap)(mech)(vendor)(maturity)(actions)(audit)(outputs), label={[font=\small\bfseries]above:U.S.--India Financial-Services Outsourcing Corridor}] (corridor) {};
+
+\end{tikzpicture}%
+}
+\caption{Integrated AI-Informed Leadership Governance Framework}
+\label{fig:integrated-framework}
+\end{figure}
+
+\subsection{Study aim, objectives, and research questions}
+This study aims to develop and refine an AI-informed leadership governance framework. It will address the defined U.S.–India outsourcing corridor. It combines AI-based anomaly detection, governance judgment, and ethical decision-making.
+
+\subsubsection{Objectives}
+\begin{itemize}
+    \item To explore behavioral, organizational, and governance conditions that contribute to proxy-worker risk in U.S.–India financial-services technology-outsourcing relationships.
+    \item To examine relevant governance and security frameworks. The analysis will identify how they address identity risk and where gaps remain.
+	\item To examine how governance stakeholders interpret, validate, and ethically use AI-derived risk indicators — managing uncertainty, false positives, privacy, and proportionality — when assessing and escalating suspected proxy-worker risk.
+	\item To develop and refine an empirically informed framework. It will integrate decision rights, evidence thresholds, ethics, escalation, and accountability.
+	\item To identify organizational and leadership practices that support accountable AI-informed leadership governance of proxy-worker risk in the U.S.–India corridor.
+\end{itemize}
+
+\subsubsection{Research questions}
+\begin{itemize}
+    \item RQ1: \textit{\RQone}
+    \item RQ2: \textit{\RQtwo}
+    \item RQ3: \textit{\RQthree}
+    \item RQ4: \textit{\RQfour}
+    \item RQ5: \textit{\RQfive}
+\end{itemize}
+
+\subsection{Alignment of objectives, research questions and evidence}
+The study design follows the main logic of this dissertation: operational signals become useful only when governance interprets them and decides what action is needed. Each objective maps to a research question, and the study is designed to develop the governance framework rather than compare or benchmark AI models.
+
+The evidence comes from interviews, document analysis, and secondary sources. Interviews show how stakeholders interpret signals, escalate issues, and assign accountability. Documents show how these processes are defined in policies, playbooks, and vendor-management practices. The findings are then coded and combined to develop the framework, propositions, and guidance for the later chapters.
+
+\begin{table}[htbp]
+\centering
+\caption{Alignment of objectives, research questions, and evidence}
+\label{tab:alignment-table}
+\begin{tabular}{p{0.18\linewidth}p{0.26\linewidth}p{0.18\linewidth}p{0.20\linewidth}p{0.16\linewidth}}
+\hline
+\textbf{Objective} & \textbf{Research question} & \textbf{Evidence source} & \textbf{Analysis approach} & \textbf{Output artifact} \\
+\hline
+Obj1: Risk determinants & RQ1: Behavioral and governance factors & Interviews; cases & Thematic coding & Risk drivers map \\
+\hline
+Obj2: Limits of controls & RQ2: Effectiveness of TPRM frameworks & Documents; reports & Comparative synthesis & Control gap summary \\
+\hline
+Obj3: AI--Indicator interpretation and ethical use & RQ3: Evaluating AI-derived risk indicators under uncertainty and proportionality & Interviews; artifacts & Thematic and cross-case analysis & Indicator interpretation and ethics themes \\
+\hline
+Obj4: Framework design & RQ4: Governance framework integration & Cross-source evidence & Conceptual synthesis & Governance framework \\
+\hline
+Obj5: Adoption practices & RQ5: Sustaining AI governance & Interviews; documents & Practice mapping & Implementation guidance \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Key contributions}
+\subsubsection{Contributions to theory}
+This dissertation treats proxy-worker risk as a governance problem involving people, identity, and decisions, not only as a technical control problem. Identity discontinuity can lead to unauthorized access, unapproved work, weak attribution, and audit uncertainty. Governance framework determines how these signals are interpreted, who owns the decision, and what action follows. Clear ownership converts one-off incident into a repeatable decision process.
+
+The study also connects AI-based risk detection with leadership governance. Detecting a risk does not decide what should happen next. Leaders still need to interpret the signal, judge its reliability, consider ethical issues, and decide on a proportionate action.
+
+The dissertation defines this as two gaps. The first is a detection gap, where scattered signals are not connected. The second is an interpretation gap, where signals exist but there is no clear decision process. Together, these gaps explain why organizations may have risk indicators but still take no action.
+
+\subsubsection{Practical contributions}
+The practical contribution of this study is a governance framework that TPRM leaders, CIOs, and vendor governance teams can use to turn weak signals into repeatable action. It will define decision-making, escalation, verification, and documentation practices based on recurring cross-case findings, so identity verification can happen with minimum disruption to delivery.
+
+The framework will map signals against clear thresholds to guide decisions, reduce ambiguity under pressure, and keep the process audit-ready. It will also provide practical guidance for vendor management based on accountability, proportionate response, and due process. This is intended to protect identity verification and delivery integrity while maintaining workable vendor relationships.
+
+\subsubsection{Policy and societal implications}
+This study also has implications for regulators and industry bodies. The two-gap framework gives a clearer way to examine third-party oversight. Detecting unusual vendor activity and deciding what that activity means are two different problems, but current supervisory guidance can treat them as one. Keeping detection and interpretation separate helps regulators and firms judge whether continuous monitoring is producing accountable action or only generating more alerts.
+
+The workforce impact is equally important. Proxy-worker risk sits between identity governance and labor practice because workers, both onshore and offshore, may be monitored using patterns such as shift timing, device use, and communication style. Without proportionality and due process, legitimate differences such as a caregiving-related schedule change or a remote-work arrangement may be treated as suspicious. Fairness, contestability, and clear evidence thresholds are therefore important not only for compliance, but also for protecting workers, especially those with less power in long subcontracting chains.
+
+The framework also addresses a broader question: how should AI-based monitoring be governed when it affects employment and access decisions? This study treats AI output as an input to human judgment, not as an automated verdict. This keeps accountability and due process with leadership even when monitoring technology develops faster than the governance around it.
+
+\begin{table}[!htbp]
+\centering
+\caption{Contribution ledger}
+\label{tab:contribution-ledger}
+\begin{tabular}{p{0.22\linewidth}p{0.22\linewidth}p{0.22\linewidth}p{0.28\linewidth}}
+\hline
+\textbf{Contribution} & \textbf{Novelty claim} & \textbf{Beneficiary} & \textbf{Where delivered (chapter/appendix artifact)} \\
+\hline
+Risk chain model & Identity-to-harm structure for proxy work & Researchers, governance leads & Chapter 1 framework narrative \\
+\hline
+Two-gap framing & Detection vs interpretation as governance lens & Scholars, TPRM leaders & Chapter 1 framing and figures \\
+\hline
+Governance mechanism & Sense making, trust calibration, ethics & Leadership teams & Chapter 1 conceptual framework \\
+\hline
+Actionable routines & Thresholds, escalation, documentation logic & Practitioners, compliance & Chapter 3 methods and findings \\
+\hline
+Implementation guidance & Repeatable adoption practices & Vendor governance teams & Chapter 5 implications \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Study propositions}
+Four governance-focused propositions link AI-derived risk indicators and governance maturity to leadership processes and outcomes. They operationalize RQ4 and RQ5 by translating the study's questions into statements about the AI-informed leadership governance framework. They will guide data collection and abductive analysis without constraining new findings.
+
+\begin{itemize}
+    \item P1. \textit{\Propone}
+    \item P2. \textit{\Proptwo}
+    \item P3. \textit{\Propthree}
+    \item P4. \textit{\Propfour}
+\end{itemize}
+
+\subsubsection{Defining the key concepts in the propositions}
+AI-derived risk indicators are signals drawn from logs, workflows, and behavior. They are input into a decision, not a decision by themselves, and they are not a measure of model performance. In this study, they matter only when governance interprets them. If treated as standalone proof, their value is much lower.
+
+Governance maturity means that who decides, how issues escalate, who is accountable, and how oversight works are clearly defined and consistently followed. Maturity here means that these processes continue to work reliably even under pressure. 
+
+Trust and acceptance describe how leaders use risk indicators with real reliance with caution. Leaders should not accept a signal blindly. They need to consider signal quality, context, and likely impact before acting. This is important to avoid both overreaction and missed risk.
+
+Transparency means that the origin of a signal can be traced and the reasoning behind a decision can be explained. This includes why an action was taken, what evidence supported it, and whether the response was proportionate to the identified risk.
+
+Data ethics covers privacy, fairness, proportionality, and due process. These principles shape how leaders interpret risk signals and decide how to respond. They also define the boundaries of what actions are appropriate after proxy-worker risk is identified.
+
+Resilience is the organization's ability to respond, recover, and reduce repeat problems without weakening governance in the process. It includes keeping oversight intact, learning from what happened, and improving the response over time.
+
+\subsubsection{Proposition rationale and limits}
+\begin{itemize}
+    \item P1. \textit{\LongPropOne}
+    \item P2. \textit{\LongPropTwo}
+    \item P3. \textit{\LongPropThree}
+    \item P4. \textit{\LongPropFour}
+\end{itemize}
+These four propositions map directly to the integrated framework presented earlier in this chapter (Figure~\ref{fig:integrated-framework}). Governance maturity and AI-derived risk indicators are the same inputs shown in the framework. Trust and acceptance, transparency, and data ethics are the mechanisms inside AI-informed leadership governance. Timely action, reduced recurrence, and resilience are the same outputs, with the learning loop feeding back into governance maturity. The propositions do not repeat the framework. They describe the conditions under which each part of the framework is expected to work and the conditions under which it may break down.
+
+\subsection{Research context and setting}
+\subsubsection{The Setting in Practice}
+This research examines U.S.--India financial-services technology-outsourcing relationships, where U.S.-based clients depend on India-based providers and their delivery partners. In this setting, identity assurance has to work as a daily governance practice, not as a periodic compliance check.
+
+Privileged access is common in production support, incident response, and service delivery. Teams depend on logs, tickets, commits, and other operational records to coordinate the work, but these records do not always confirm who actually performed it. This becomes more difficult when staffing changes or substitutions happen inside a multi-tier vendor structure.
+
+This study treats that condition as part of the normal outsourcing environment, not as an exception. It examines how AI-informed leadership governance can maintain accountability when operational records do not clearly show who is responsible for an action. The setting is intended to represent this type of outsourcing relationship and not any specific organization.
+
+\subsubsection{Governance stakeholders and decision rights}
+Several stakeholder groups are involved in proxy-worker risk decisions. CIO and technology leadership focus on delivery continuity and operational performance. TPRM and vendor governance focus on vendor accountability, contracts, and staffing. Security and identity-and-access-management teams handle access control and identity verification. Risk, compliance, and audit focus on regulatory requirements and decision records. Vendor delivery leadership is responsible for staffing, supervision, and corrective action.
+
+Decision rights are distributed across these groups. Delivery and security may identify and triage the issue, but verification and containment need coordination between governance, security, and the vendor. It should be clear who can approve an identity check, restrict access, escalate corrective action, and review the decision later. These decisions also need to be documented for accountability and audit purposes.
+
+This distribution of responsibility is itself a governance problem. When roles are unclear, delivery pressure can push verification and escalation aside. This study therefore examines how decision rights and escalation are defined, used, and documented in actual delivery settings.
+
+\subsubsection{Regulatory setting and standards that apply}
+Governance starts to break down when it is unclear who is responsible for an action. Under delivery pressure, identity verification may then get pushed aside and the issue may remain unnoticed for ever. This study examines how decision rights are defined, how escalation happens in practice, and how these decisions are documented in everyday delivery.
+
+The study also operates within a broader standards environment. These standards influence how leaders interpret proxy-worker risk indicators, what action they can take, and what ethical limits apply, especially when access or employment decisions are involved. They also define the accountability requirements that the proposed framework needs to meet.
+
+\subsection{What the study covers, assumes, and does not cover}
+This research examines technology outsourcing in financial services, where banks and other large organizations depend on third-party vendors, subcontractors, and offshore development centers for software, infrastructure, and data services. The study focuses only on U.S.-based financial-services organizations and India-based technology providers. Other outsourcing corridors are outside the empirical scope.
+
+The study looks at this setting through leadership, governance, ethics, and third-party risk management. It includes proxy-worker situations where a person gains access to client systems by misrepresenting their identity instead of working under an approved identity. It also examines AI-derived risk indicators and the organizational factors that affect how leaders interpret and act on them.
+
+The provisional framework will be developed and refined through abductive analysis. The study does not claim statistical generalization or external validation.
+
+\subsubsection{Delimitations}
+The delimitations reflect deliberate choices based on the unit of analysis. First, the study is limited to U.S.-based financial-services organizations outsourcing technology services to India-based providers. This is a large and established outsourcing corridor where identity assurance and vendor governance have real operational importance. The findings are not intended to represent global outsourcing in general.
+
+Second, the industry scope is limited to financial-services technology outsourcing. The regulatory requirements in this sector make proxy-worker risk important to compliance and governance, and the findings should not be generalized to other industries.
+
+Third, the study focuses on leaders and professionals responsible for vendor governance, risk, access, and accountability. It examines decision rights, escalation, and accountability rather than the individual contributors performing the work. This keeps the analysis aligned with the AI-informed leadership governance mechanism examined in the study.
+
+Finally, the study focuses on governance processes, decisions, and routines. It does not include penetration testing, forensic analysis, or evaluation of technical tools. The findings therefore do not make claims about tool performance or system-testing effectiveness.
+\begin{table}[htbp]
+\centering
+\caption{Scope boundary map}
+\label{tab:scope-boundary-map}
+\begin{tabular}{p{0.20\linewidth}p{0.20\linewidth}p{0.26\linewidth}p{0.28\linewidth}}
+\hline
+\textbf{Included} & \textbf{Excluded} & \textbf{Rationale} & \textbf{Implication for interpretation} \\
+\hline
+U.S.-based financial-services client organizations outsourcing technology services to India-based providers & Other geographies & High-volume, mature corridor & Findings bounded to this context \\
+\hline
+Financial-services technology outsourcing & Non-financial sectors & Strong governance expectations & Sector-specific applicability \\
+\hline
+Leadership governance roles & General workforce behavior & Unit of analysis is decision rights & Focus on governance mechanisms \\
+\hline
+Vendor oversight processes & Technical penetration testing & Governance, not tool validation & No claims on system vulnerabilities \\
+\hline
+Decision routines and escalation & Forensic investigation & Emphasis on accountability & Interpret as governance guidance \\
+\hline
+Proxy-worker identity risk & Broad cybersecurity redesign & Scope control & Not a full security program design \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsubsection{Assumptions}
+\begin{itemize}
+    \item Accurate representation and confidentiality: Vendor risk governance practices will be described as accurately as possible while protecting sensitive and confidential information.
+    \item Research ethics: The study will follow standard research ethics, including informed consent, confidentiality, and anonymization where required.
+    \item Assumed reliability of AI-derived risk indicators: The study assumes that the organization's tools can generate useful indicators of unusual behavior. It does not test or evaluate their technical capability.
+    \item Role of leadership: The study assumes that leadership influences how AI-derived risk indicators are interpreted and used.
+    \item Transferability to similar settings: Readers may assess whether the findings are transferable to similar regulated outsourcing settings. The dissertation will provide enough contextual detail to support that judgment.
+\end{itemize}
+
+\subsubsection{Limitations}
+
+\begin{itemize}
+    \item Limits on access: The study does not use live production systems or direct vendor data. It relies on anonymized case material and participant accounts.
+    \item Focus on financial services: The study focuses on technology outsourcing in financial services, so the findings may apply less to less regulated sectors or smaller organizations.
+    \item AI capability variation: AI tools vary in maturity, data quality, and transparency. Since the tools themselves are not evaluated, the findings focus on how AI-derived indicators are interpreted and used rather than on the capability of the underlying tools.
+    \item Response bias: Governance leaders may not fully disclose problems or ethical concerns related to AI because of reputational concerns or social desirability bias.
+    \item Temporal context: AI and its surrounding governance environment are changing quickly. The findings therefore reflect conditions at the time of the research and may need reassessment as those conditions change.
+\end{itemize}
+\subsubsection{What this study does not do}
+
+This study focuses on governance, not technical diagnosis. It does not include penetration testing, forensic analysis, vulnerability validation, incident root-cause analysis, or benchmarking AI or machine-learning performance using measures such as accuracy, precision, or recall. AI-derived risk indicators are treated as inputs to governance decisions, not as technical outputs to be optimized. The study also does not redesign the overall cybersecurity process or evaluate the performance of the outsourced process itself. Its focus is narrower: how leaders interpret proxy-worker risk signals and turn them into accountable action through identity-linked governance processes. This boundary is deliberate and keeps the study within what it can reasonably examine.
+
+\subsection{Chapter summary}
+
+Chapter 1 presents proxy-worker risk as a human-layer governance problem in financial-services outsourcing. AI-derived risk indicators become useful only when governance interprets them and decides what action should follow. The chapter defines the study's purpose, research questions, conceptual framework, propositions, contributions, scope, delimitations, limitations, and exclusions. These boundaries keep the study focused on the governance problem it is designed to examine.
+
+Chapter 2 develops the theoretical foundation for third-party risk governance, AI-derived risk indicators, and ethical decision-making. It provides the literature and evidence needed to support the analysis and further develop the governance framework.

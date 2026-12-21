@@ -1,0 +1,62 @@
+% !TeX root = ../main.tex
+% \documentclass[stu,12pt]{apa7}
+\documentclass[stu,12pt,floatsintext]{apa7}
+
+% Basic packages
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{csquotes}
+\usepackage{graphicx}
+\usepackage{calc}
+\usepackage{longtable}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{amssymb}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,calc}
+
+% Biblatex APA
+\usepackage[
+  backend=biber,
+  style=apa,
+  sortcites=true,
+  sorting=nyt,
+  natbib=true
+]{biblatex}
+\DeclareLanguageMapping{english}{english-apa}
+\addbibresource{sections/references.bib}
+
+% Document metadata
+\newcommand{\thesistitle}{Leadership Governance and Proxy-Worker Risk in Financial-Services Outsourcing: An AI-Informed Framework for Accountable Oversight}
+\newcommand{\thesisshorttitle}{An AI-Informed Framework for Accountable Oversight}
+\newcommand{\thesisauthor}{By: Varghese Chacko}
+\newcommand{\thesiscourse}{Topic Proposal for the degree of\\Doctor of Business Administration (DBA) in Emerging Technologies \\(Concentration in Generative AI)}
+\newcommand{\thesisaffiliation}{GGU WORLD WIDE\, GOLDEN GATE UNIVERSITY}
+\newcommand{\thesischairname}{Dr. Aniket Mhala}
+\newcommand{\thesisprofessor}{\underline{\makebox[\widthof{Name of Committee Chair}][c]{\thesischairname}}\\Name of Committee Chair\\[0.25in]}
+\newcommand{\thesisduedate}{\makebox[\widthof{Name of Committee Chair}][r]{Date: }\underline{\makebox[\widthof{July 17, 2026}][c]{July 17, 2026}}}
+\newcommand{\thesislogo}{figures/university-logo.png}
+
+\newcommand{\RQone}{What behavioral, organizational, and governance conditions contribute to proxy-worker risk in U.S.--India financial-services technology-outsourcing relationships?}
+\newcommand{\RQtwo}{How do existing thirdparty-risk and outsourcing governance processes address identity vulnerabilities? Where do stakeholders identify gaps within the U.S.--India corridor?}
+\newcommand{\RQthree}{How do stakeholders evaluate and use AI-derived risk indicators? How do they manage uncertainty, false positives, privacy, and proportionality?}
+\newcommand{\RQfour}{What AI-informed leadership governance components convert AI-derived proxy-worker risk indicators into accountable, ethical, proportionate, and audit-ready action?}
+\newcommand{\RQfive}{What organizational and leadership practices support sustained AI-informed leadership governance of proxy-worker risk in U.S.--India financial-services technology outsourcing?}
+
+\newcommand{\Propone}{Integrating AI-derived risk indicators into clear governance processes should support faster verification, escalation, and containment than ad hoc decisions.}
+\newcommand{\Proptwo}{Clear decision rights and accountability should support calibrated reliance on AI-derived risk indicators.}
+\newcommand{\Propthree}{Traceable indicators, documented reasons, and ethical data practices should strengthen auditability and organizational learning.}
+\newcommand{\Propfour}{Human review, ethical boundaries, trust calibration, and documented escalation should support accountable response and recovery.}
+
+\newcommand{\LongPropOne}{Integrating AI-derived risk indicators into clear governance processes should support faster verification, escalation, and containment than ad hoc decisions. This may break down when monitoring data is limited, false positives increase, or vendor visibility is weak. Under these conditions, verification and escalation may slow down and containment may be delayed.}
+\newcommand{\LongPropTwo}{ Clear decision rights and accountability should support calibrated reliance on AI-derived risk indicators. Leaders are more likely to use the indicators appropriately when it is clear who decides, when an issue should escalate, and who is accountable. This may break down when roles are unclear, responsibilities are disputed, or governance steps are skipped to keep delivery moving.}
+\newcommand{\LongPropThree}{Traceable indicators, documented reasons, and ethical data practices should strengthen auditability and organizational learning. Leaders should be able to identify where a signal came from, explain why an action was taken, and show that data was handled ethically. This may become difficult when evidence is incomplete, privacy limits restrict access, or decisions are poorly documented. These weaknesses can reduce auditability and limit the organization's ability to learn from the event.}
+\newcommand{\LongPropFour}{Human review, ethical boundaries, trust calibration, and documented escalation should support accountable response and recovery. Human review helps prevent AI-derived indicators from becoming automatic decisions, while ethical boundaries and calibrated trust help keep the response proportionate. Documented escalation also makes it clear how the issue was handled and who was responsible. This may break down when human review is weak, ethical limits are ignored, trust in the indicators is poorly calibrated, or escalation is not properly documented, reducing both accountability and recovery.}
+
+\title{\thesistitle}
+\shorttitle{\thesisshorttitle}
+\author{\thesisauthor}
+\authorsaffiliations{\thesisaffiliation}
+\course{\thesiscourse}
+\professor{\thesisprofessor}
+\duedate{\thesisduedate}

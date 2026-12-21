@@ -1,0 +1,509 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/apasortcite//global/global/global}
+    \entry{AlmohaimeedEtAl2025}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=d2ec6c47a3fc963f2502051d998d90b4}{%
+           family={Almohaimeed},
+           familyi={A\bibinitperiod},
+           given={Muhannad},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7d33f34ad970144d97cdeeba67e70775}{%
+           family={Albalwy},
+           familyi={A\bibinitperiod},
+           given={Faisal},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=648dc37d76f936d92b5ca50e9297adc1}{%
+           family={Alharbi},
+           familyi={A\bibinitperiod},
+           given={Rawan},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a70950494abb45bbafd93a0d843af554}{%
+           family={Alqarni},
+           familyi={A\bibinitperiod},
+           given={Aisha},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=75635f9c621a386fbbc6c2a9187f735a}{%
+           family={Aljohani},
+           familyi={A\bibinitperiod},
+           given={Abrar},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{25d7ac1c9cee9049c6898d2b63b898d0}
+      \strng{fullhash}{4ea6e611eef4cb5fd01c974d5aa676e7}
+      \strng{fullhashraw}{4ea6e611eef4cb5fd01c974d5aa676e7}
+      \strng{bibnamehash}{4ea6e611eef4cb5fd01c974d5aa676e7}
+      \strng{authorbibnamehash}{4ea6e611eef4cb5fd01c974d5aa676e7}
+      \strng{authornamehash}{25d7ac1c9cee9049c6898d2b63b898d0}
+      \strng{authorfullhash}{4ea6e611eef4cb5fd01c974d5aa676e7}
+      \strng{authorfullhashraw}{4ea6e611eef4cb5fd01c974d5aa676e7}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Intelligent Information Management}
+      \field{number}{3}
+      \field{title}{Developing a Comprehensive Cyber Risk Assessment Framework for Supply Chains: Insights into Third-Party Vulnerabilities and Security Gaps}
+      \field{volume}{17}
+      \field{year}{2025}
+      \field{pages}{58\bibrangedash 77}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.4236/iim.2025.173004
+      \endverb
+    \endentry
+    \entry{EjioforEtAl2025}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9fc794151f307d53bb841be28f1f5e21}{%
+           family={Ejiofor},
+           familyi={E\bibinitperiod},
+           given={{O.}},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5c0dd344b73d1de51376be61a26ad0ac}
+      \strng{fullhash}{5c0dd344b73d1de51376be61a26ad0ac}
+      \strng{fullhashraw}{5c0dd344b73d1de51376be61a26ad0ac}
+      \strng{bibnamehash}{5c0dd344b73d1de51376be61a26ad0ac}
+      \strng{authorbibnamehash}{5c0dd344b73d1de51376be61a26ad0ac}
+      \strng{authornamehash}{5c0dd344b73d1de51376be61a26ad0ac}
+      \strng{authorfullhash}{5c0dd344b73d1de51376be61a26ad0ac}
+      \strng{authorfullhashraw}{5c0dd344b73d1de51376be61a26ad0ac}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Engineering Research and Reports}
+      \field{note}{Article no. JERR.135872}
+      \field{number}{5}
+      \field{title}{AI-Driven Risk Assessment for Enhancing Third Party Vendor Security in Healthcare Systems}
+      \field{volume}{27}
+      \field{year}{2025}
+      \field{pages}{117\bibrangedash 137}
+      \range{pages}{21}
+      \verb{doi}
+      \verb 10.9734/jerr/2025/v27i51498
+      \endverb
+    \endentry
+    \entry{HallerWallen2016}{report}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=e473060f4fcf4164dcc1b93f6fcad970}{%
+           family={Haller},
+           familyi={H\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=59091af03c51b3acefe846f97cd5f571}{%
+           family={Wallen},
+           familyi={W\bibinitperiod},
+           given={Charles\bibnamedelima M.},
+           giveni={C\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Software Engineering Institute, Carnegie Mellon University}%
+      }
+      \strng{namehash}{58c2ed99854859922127387ea762f240}
+      \strng{fullhash}{58c2ed99854859922127387ea762f240}
+      \strng{fullhashraw}{58c2ed99854859922127387ea762f240}
+      \strng{bibnamehash}{58c2ed99854859922127387ea762f240}
+      \strng{authorbibnamehash}{58c2ed99854859922127387ea762f240}
+      \strng{authornamehash}{58c2ed99854859922127387ea762f240}
+      \strng{authorfullhash}{58c2ed99854859922127387ea762f240}
+      \strng{authorfullhashraw}{58c2ed99854859922127387ea762f240}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{9}
+      \field{note}{Distribution Statement A: Approved for Public Release; Distribution Is Unlimited}
+      \field{title}{Managing Third Party Risk in Financial Services Organizations: A Resilience-Based Approach}
+      \field{type}{techreport}
+      \field{year}{2016}
+    \endentry
+    \entry{IBMPonemon2025CostOfBreach}{report}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=cbf44511d041dc6d1dd73cc0c033122c}{%
+           family={{IBM}},
+           familyi={I\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=90934535280af6cfb41a281a6b154b2e}{%
+           family={{Ponemon Institute}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{846e43edb412bcf7f6c3467fd419d1c9}
+      \strng{fullhash}{846e43edb412bcf7f6c3467fd419d1c9}
+      \strng{fullhashraw}{846e43edb412bcf7f6c3467fd419d1c9}
+      \strng{bibnamehash}{846e43edb412bcf7f6c3467fd419d1c9}
+      \strng{authorbibnamehash}{846e43edb412bcf7f6c3467fd419d1c9}
+      \strng{authornamehash}{846e43edb412bcf7f6c3467fd419d1c9}
+      \strng{authorfullhash}{846e43edb412bcf7f6c3467fd419d1c9}
+      \strng{authorfullhashraw}{846e43edb412bcf7f6c3467fd419d1c9}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Study of 600 organizations impacted between March 2024 and February 2025}
+      \field{title}{Cost of a Data Breach Report 2025: The AI Oversight Gap}
+      \field{year}{2025}
+    \endentry
+    \entry{Moodys2025ReactiveProactiveAI}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1eae24d29bea83a8ed89f32d4c4bb4b5}{%
+           family={{Moody's}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{1eae24d29bea83a8ed89f32d4c4bb4b5}
+      \strng{fullhash}{1eae24d29bea83a8ed89f32d4c4bb4b5}
+      \strng{fullhashraw}{1eae24d29bea83a8ed89f32d4c4bb4b5}
+      \strng{bibnamehash}{1eae24d29bea83a8ed89f32d4c4bb4b5}
+      \strng{authorbibnamehash}{1eae24d29bea83a8ed89f32d4c4bb4b5}
+      \strng{authornamehash}{1eae24d29bea83a8ed89f32d4c4bb4b5}
+      \strng{authorfullhash}{1eae24d29bea83a8ed89f32d4c4bb4b5}
+      \strng{authorfullhashraw}{1eae24d29bea83a8ed89f32d4c4bb4b5}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Study conducted with We Live Context}
+      \field{title}{From reactive to proactive: How AI is transforming risk and compliance}
+      \field{year}{2025}
+    \endentry
+    \entry{Whistic2025ImpactReport}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c6d88829c78a28113c2f3aa8dc7176c1}{%
+           family={{Whistic}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{c6d88829c78a28113c2f3aa8dc7176c1}
+      \strng{fullhash}{c6d88829c78a28113c2f3aa8dc7176c1}
+      \strng{fullhashraw}{c6d88829c78a28113c2f3aa8dc7176c1}
+      \strng{bibnamehash}{c6d88829c78a28113c2f3aa8dc7176c1}
+      \strng{authorbibnamehash}{c6d88829c78a28113c2f3aa8dc7176c1}
+      \strng{authornamehash}{c6d88829c78a28113c2f3aa8dc7176c1}
+      \strng{authorfullhash}{c6d88829c78a28113c2f3aa8dc7176c1}
+      \strng{authorfullhashraw}{c6d88829c78a28113c2f3aa8dc7176c1}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Survey of 525 risk and information security professionals}
+      \field{title}{Third-Party Risk Management 2025 Impact Report}
+      \field{year}{2025}
+    \endentry
+    \entry{WEF2023CybersecurityOutlook}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9f6d16e0eaf271813481bd46be0c7a35}{%
+           family={{World Economic Forum}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{9f6d16e0eaf271813481bd46be0c7a35}
+      \strng{fullhash}{9f6d16e0eaf271813481bd46be0c7a35}
+      \strng{fullhashraw}{9f6d16e0eaf271813481bd46be0c7a35}
+      \strng{bibnamehash}{9f6d16e0eaf271813481bd46be0c7a35}
+      \strng{authorbibnamehash}{9f6d16e0eaf271813481bd46be0c7a35}
+      \strng{authornamehash}{9f6d16e0eaf271813481bd46be0c7a35}
+      \strng{authorfullhash}{9f6d16e0eaf271813481bd46be0c7a35}
+      \strng{authorfullhashraw}{9f6d16e0eaf271813481bd46be0c7a35}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{1}
+      \field{note}{In collaboration with Accenture}
+      \field{title}{Global Cybersecurity Outlook 2023}
+      \field{type}{Insight Report}
+      \field{year}{2023}
+    \endentry
+  \enddatalist
+  \datalist[entry]{nyt/global//global/global/global}
+    \entry{AlmohaimeedEtAl2025}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=d2ec6c47a3fc963f2502051d998d90b4}{%
+           family={Almohaimeed},
+           familyi={A\bibinitperiod},
+           given={Muhannad},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7d33f34ad970144d97cdeeba67e70775}{%
+           family={Albalwy},
+           familyi={A\bibinitperiod},
+           given={Faisal},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=648dc37d76f936d92b5ca50e9297adc1}{%
+           family={Alharbi},
+           familyi={A\bibinitperiod},
+           given={Rawan},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a70950494abb45bbafd93a0d843af554}{%
+           family={Alqarni},
+           familyi={A\bibinitperiod},
+           given={Aisha},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=75635f9c621a386fbbc6c2a9187f735a}{%
+           family={Aljohani},
+           familyi={A\bibinitperiod},
+           given={Abrar},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{25d7ac1c9cee9049c6898d2b63b898d0}
+      \strng{fullhash}{4ea6e611eef4cb5fd01c974d5aa676e7}
+      \strng{fullhashraw}{4ea6e611eef4cb5fd01c974d5aa676e7}
+      \strng{bibnamehash}{4ea6e611eef4cb5fd01c974d5aa676e7}
+      \strng{authorbibnamehash}{4ea6e611eef4cb5fd01c974d5aa676e7}
+      \strng{authornamehash}{25d7ac1c9cee9049c6898d2b63b898d0}
+      \strng{authorfullhash}{4ea6e611eef4cb5fd01c974d5aa676e7}
+      \strng{authorfullhashraw}{4ea6e611eef4cb5fd01c974d5aa676e7}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Intelligent Information Management}
+      \field{number}{3}
+      \field{title}{Developing a Comprehensive Cyber Risk Assessment Framework for Supply Chains: Insights into Third-Party Vulnerabilities and Security Gaps}
+      \field{volume}{17}
+      \field{year}{2025}
+      \field{pages}{58\bibrangedash 77}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.4236/iim.2025.173004
+      \endverb
+    \endentry
+    \entry{EjioforEtAl2025}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9fc794151f307d53bb841be28f1f5e21}{%
+           family={Ejiofor},
+           familyi={E\bibinitperiod},
+           given={{O.}},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5c0dd344b73d1de51376be61a26ad0ac}
+      \strng{fullhash}{5c0dd344b73d1de51376be61a26ad0ac}
+      \strng{fullhashraw}{5c0dd344b73d1de51376be61a26ad0ac}
+      \strng{bibnamehash}{5c0dd344b73d1de51376be61a26ad0ac}
+      \strng{authorbibnamehash}{5c0dd344b73d1de51376be61a26ad0ac}
+      \strng{authornamehash}{5c0dd344b73d1de51376be61a26ad0ac}
+      \strng{authorfullhash}{5c0dd344b73d1de51376be61a26ad0ac}
+      \strng{authorfullhashraw}{5c0dd344b73d1de51376be61a26ad0ac}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Engineering Research and Reports}
+      \field{note}{Article no. JERR.135872}
+      \field{number}{5}
+      \field{title}{AI-Driven Risk Assessment for Enhancing Third Party Vendor Security in Healthcare Systems}
+      \field{volume}{27}
+      \field{year}{2025}
+      \field{pages}{117\bibrangedash 137}
+      \range{pages}{21}
+      \verb{doi}
+      \verb 10.9734/jerr/2025/v27i51498
+      \endverb
+    \endentry
+    \entry{HallerWallen2016}{report}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=e473060f4fcf4164dcc1b93f6fcad970}{%
+           family={Haller},
+           familyi={H\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=59091af03c51b3acefe846f97cd5f571}{%
+           family={Wallen},
+           familyi={W\bibinitperiod},
+           given={Charles\bibnamedelima M.},
+           giveni={C\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {Software Engineering Institute, Carnegie Mellon University}%
+      }
+      \strng{namehash}{58c2ed99854859922127387ea762f240}
+      \strng{fullhash}{58c2ed99854859922127387ea762f240}
+      \strng{fullhashraw}{58c2ed99854859922127387ea762f240}
+      \strng{bibnamehash}{58c2ed99854859922127387ea762f240}
+      \strng{authorbibnamehash}{58c2ed99854859922127387ea762f240}
+      \strng{authornamehash}{58c2ed99854859922127387ea762f240}
+      \strng{authorfullhash}{58c2ed99854859922127387ea762f240}
+      \strng{authorfullhashraw}{58c2ed99854859922127387ea762f240}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{9}
+      \field{note}{Distribution Statement A: Approved for Public Release; Distribution Is Unlimited}
+      \field{title}{Managing Third Party Risk in Financial Services Organizations: A Resilience-Based Approach}
+      \field{type}{techreport}
+      \field{year}{2016}
+    \endentry
+    \entry{IBMPonemon2025CostOfBreach}{report}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=cbf44511d041dc6d1dd73cc0c033122c}{%
+           family={{IBM}},
+           familyi={I\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=90934535280af6cfb41a281a6b154b2e}{%
+           family={{Ponemon Institute}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{846e43edb412bcf7f6c3467fd419d1c9}
+      \strng{fullhash}{846e43edb412bcf7f6c3467fd419d1c9}
+      \strng{fullhashraw}{846e43edb412bcf7f6c3467fd419d1c9}
+      \strng{bibnamehash}{846e43edb412bcf7f6c3467fd419d1c9}
+      \strng{authorbibnamehash}{846e43edb412bcf7f6c3467fd419d1c9}
+      \strng{authornamehash}{846e43edb412bcf7f6c3467fd419d1c9}
+      \strng{authorfullhash}{846e43edb412bcf7f6c3467fd419d1c9}
+      \strng{authorfullhashraw}{846e43edb412bcf7f6c3467fd419d1c9}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Study of 600 organizations impacted between March 2024 and February 2025}
+      \field{title}{Cost of a Data Breach Report 2025: The AI Oversight Gap}
+      \field{year}{2025}
+    \endentry
+    \entry{Moodys2025ReactiveProactiveAI}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1eae24d29bea83a8ed89f32d4c4bb4b5}{%
+           family={{Moody's}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{1eae24d29bea83a8ed89f32d4c4bb4b5}
+      \strng{fullhash}{1eae24d29bea83a8ed89f32d4c4bb4b5}
+      \strng{fullhashraw}{1eae24d29bea83a8ed89f32d4c4bb4b5}
+      \strng{bibnamehash}{1eae24d29bea83a8ed89f32d4c4bb4b5}
+      \strng{authorbibnamehash}{1eae24d29bea83a8ed89f32d4c4bb4b5}
+      \strng{authornamehash}{1eae24d29bea83a8ed89f32d4c4bb4b5}
+      \strng{authorfullhash}{1eae24d29bea83a8ed89f32d4c4bb4b5}
+      \strng{authorfullhashraw}{1eae24d29bea83a8ed89f32d4c4bb4b5}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Study conducted with We Live Context}
+      \field{title}{From reactive to proactive: How AI is transforming risk and compliance}
+      \field{year}{2025}
+    \endentry
+    \entry{Whistic2025ImpactReport}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c6d88829c78a28113c2f3aa8dc7176c1}{%
+           family={{Whistic}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{c6d88829c78a28113c2f3aa8dc7176c1}
+      \strng{fullhash}{c6d88829c78a28113c2f3aa8dc7176c1}
+      \strng{fullhashraw}{c6d88829c78a28113c2f3aa8dc7176c1}
+      \strng{bibnamehash}{c6d88829c78a28113c2f3aa8dc7176c1}
+      \strng{authorbibnamehash}{c6d88829c78a28113c2f3aa8dc7176c1}
+      \strng{authornamehash}{c6d88829c78a28113c2f3aa8dc7176c1}
+      \strng{authorfullhash}{c6d88829c78a28113c2f3aa8dc7176c1}
+      \strng{authorfullhashraw}{c6d88829c78a28113c2f3aa8dc7176c1}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Survey of 525 risk and information security professionals}
+      \field{title}{Third-Party Risk Management 2025 Impact Report}
+      \field{year}{2025}
+    \endentry
+    \entry{WEF2023CybersecurityOutlook}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9f6d16e0eaf271813481bd46be0c7a35}{%
+           family={{World Economic Forum}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{9f6d16e0eaf271813481bd46be0c7a35}
+      \strng{fullhash}{9f6d16e0eaf271813481bd46be0c7a35}
+      \strng{fullhashraw}{9f6d16e0eaf271813481bd46be0c7a35}
+      \strng{bibnamehash}{9f6d16e0eaf271813481bd46be0c7a35}
+      \strng{authorbibnamehash}{9f6d16e0eaf271813481bd46be0c7a35}
+      \strng{authornamehash}{9f6d16e0eaf271813481bd46be0c7a35}
+      \strng{authorfullhash}{9f6d16e0eaf271813481bd46be0c7a35}
+      \strng{authorfullhashraw}{9f6d16e0eaf271813481bd46be0c7a35}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{1}
+      \field{note}{In collaboration with Accenture}
+      \field{title}{Global Cybersecurity Outlook 2023}
+      \field{type}{Insight Report}
+      \field{year}{2023}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
