@@ -1,0 +1,115 @@
+# ============================================================
+# LaTeX build files
+# ============================================================
+
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.brf
+*.fdb_latexmk
+*.fls
+*.fmt
+*.fot
+*.lof
+*.log
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex
+*.synctex.gz
+*.toc
+*.vrb
+*.xdv
+
+# Index / glossary files
+*.acn
+*.acr
+*.alg
+*.glg
+*.glo
+*.gls
+*.glsdefs
+*.idx
+*.ilg
+*.ind
+*.ist
+*.loa
+*.lol
+
+# Bibliography temporary files
+*.bib.bak
+*-blx.aux
+*.dvi
+
+# ============================================================
+# Build directories
+# ============================================================
+
+build/
+out/
+output/
+.tmp/
+temp/
+
+# ============================================================
+# Generated PDFs
+# ============================================================
+
+# Ignore normal compiled PDFs
+*.pdf
+
+# But keep intentionally archived/submitted milestone PDFs
+!milestones/*.pdf
+
+# ============================================================
+# Editor / IDE files
+# ============================================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+
+# TeXstudio / TeXmaker
+*.txss
+*.txss2
+*.tps
+
+# ============================================================
+# Operating system files
+# ============================================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================================
+# LaTeX packages / generated artifacts
+# ============================================================
+
+*.pyg
+*.pygtex
+*.pygstyle
+_minted-*/
+minted-*/
+
+# TikZ / externalization
+*.md5
+*.dpth
+tikz-cache/
+
+# ============================================================
+# Miscellaneous
+# ============================================================
+
+*.lock
+*.backup
+
+*.pdf
+!milestones/*.pdf
